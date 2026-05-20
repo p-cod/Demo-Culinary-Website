@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velora Bistro — Premium Dining in Lagos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══ CURSOR ═══ -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ═══ LOADER ═══ -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-script">Velora</span>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-script">Velora</span>
+      <span class="logo-word">BISTRO</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#menu" class="nav-link">Menu</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+      <li><a href="#reservation" class="nav-cta">Reserve</a></li>
+    </ul>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600&q=80" alt="Velora Bistro" class="hero-img" />
+      <div class="hero-overlay"></div>
+      <div class="hero-grain"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal">Lagos · Continental & Fusion</p>
+      <h1 class="hero-title reveal">
+        <span>Where Every</span>
+        <em>Plate Tells</em>
+        <span>a Story</span>
+      </h1>
+      <p class="hero-sub reveal">An intimate culinary journey through the finest continental flavours,<br>reimagined with bold African soul.</p>
+      <div class="hero-btns reveal">
+        <a href="#menu" class="btn-primary">View Menu</a>
+        <a href="#reservation" class="btn-ghost">Book a Table</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-badge">
+      <svg viewBox="0 0 100 100"><path id="curve" d="M 50,50 m -37,0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"/><text><textPath href="#curve">FINE DINING · EST. 2019 · LAGOS ·</textPath></text></svg>
+      <span class="badge-star">✦</span>
+    </div>
+  </section>
+
+  <!-- ═══ MARQUEE ═══ -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span>Continental Cuisine</span><span class="mx">✦</span>
+      <span>Fusion Flavours</span><span class="mx">✦</span>
+      <span>Premium Wines</span><span class="mx">✦</span>
+      <span>Chef's Table</span><span class="mx">✦</span>
+      <span>Private Dining</span><span class="mx">✦</span>
+      <span>Lagos Finest</span><span class="mx">✦</span>
+      <span>Continental Cuisine</span><span class="mx">✦</span>
+      <span>Fusion Flavours</span><span class="mx">✦</span>
+      <span>Premium Wines</span><span class="mx">✦</span>
+      <span>Chef's Table</span><span class="mx">✦</span>
+      <span>Private Dining</span><span class="mx">✦</span>
+      <span>Lagos Finest</span><span class="mx">✦</span>
+    </div>
+  </div>
+
+  <!-- ═══ MENU ═══ -->
+  <section class="section menu-section" id="menu">
+    <div class="section-header">
+      <p class="section-eyebrow">Curated Selections</p>
+      <h2 class="section-title">Our Menu</h2>
+      <div class="title-ornament"><span></span><span class="orn-diamond">◆</span><span></span></div>
+    </div>
+    <div class="menu-tabs">
+      <button class="tab active" data-tab="starters">Starters</button>
+      <button class="tab" data-tab="mains">Main Courses</button>
+      <button class="tab" data-tab="desserts">Desserts</button>
+      <button class="tab" data-tab="drinks">Drinks</button>
+    </div>
+    <div class="menu-panels">
+
+      <div class="menu-panel active" id="tab-starters">
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1678286742832-26543bb49959?w=400&q=80" alt="Burrata"/></div>
+            <div class="menu-info">
+              <div class="menu-top"><h3>Truffle Burrata</h3><span class="price">₦12,500</span></div>
+              <p>Creamy burrata, shaved black truffle, heirloom tomato, aged balsamic reduction & micro herbs.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=400&q=80" alt="Sashimi"/></div>
+            <div class="menu-info">
+              <div class="menu-top"><h3>Tiger Prawn Bisque</h3><span class="price">₦9,800</span></div>
+              <p>Velvety saffron-infused bisque, Atlantic tiger prawns, cognac cream & crispy tapioca.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1533777857889-4be7c70b33f7?w=400&q=80" alt="Foie Gras"/></div>
+            <div class="menu-info">
+              <div class="menu-top"><h3>Smoked Foie Gras</h3><span class="price">₦18,000</span></div>
+              <p>Pan-seared duck liver, mango-ginger chutney, brioche toast & pink peppercorn jus.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1572441713132-51c75654db73?w=400&q=80" alt="Tartare"/></div>
+            <div class="menu-info">
+              <div class="menu-top"><h3>Wagyu Beef Tartare</h3><span class="price">₦22,000</span></div>
+              <p>Hand-cut A5 Wagyu, capers, shallots, quail yolk, dijon emulsion & pomme gaufrette.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-mains">
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&q=80" alt="Steak"/></div>
+            <div class="menu-info">
+              <div class="menu-top"><h3>Prime Côte de Bœuf</h3><span class="price">₦58,000</span></div>
+              <p>1kg dry-aged rib-eye, bone marrow butter, truffle pomme purée & seasonal jus.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&q=80" alt="Salmon"/></div>
+            <div class="menu-info">
+              <div class="menu-top"><h3>Atlantic Salmon en Croûte</h3><span class="price">₦38,500</span></div>
+              <p>Herb-crusted salmon Wellington, duxelles, spinach, beurre blanc & fine haricots.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=400&q=80" alt="Lamb"/></div>
+            <div class="menu-info">
+              <div class="menu-top"><h3>Rack of Lamb</h3><span class="price">₦45,000</span></div>
+              <p>French-trimmed lamb, pistou crust, ratatouille confit, anchovy jus & lavender oil.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=400&q=80" alt="Pasta"/></div>
+            <div class="menu-info">
+              <div class="menu-top"><h3>Black Truffle Tagliolini</h3><span class="price">₦28,000</span></div>
+              <p>Hand-rolled egg pasta, Périgord black truffle, aged Parmigiano, drawn brown butter.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-desserts">
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=400&q=80" alt="Soufflé"/></div>
+            <div class="menu-info">
+              <div class="menu-top"><h3>Grand Marnier Soufflé</h3><span class="price">₦11,500</span></div>
+              <p>Classic hot soufflé, orange liqueur, Chantilly cream & candied zest.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80" alt="Tart"/></div>
+            <div class="menu-info">
+              <div class="menu-top"><h3>Valrhona Chocolate Tart</h3><span class="price">₦9,500</span></div>
+              <p>72% dark ganache tart, salted caramel, hazelnut praline & gold leaf.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?w=400&q=80" alt="Panna Cotta"/></div>
+            <div class="menu-info">
+              <div class="menu-top"><h3>Jasmine Panna Cotta</h3><span class="price">₦8,200</span></div>
+              <p>Delicate jasmine-infused cream, lychee gelée, rose water pearls & fresh berries.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=400&q=80" alt="Ice Cream"/></div>
+            <div class="menu-info">
+              <div class="menu-top"><h3>Petit Fours Plate</h3><span class="price">₦7,500</span></div>
+              <p>House selection of mignardises — macarons, truffles, fruit jellies & financiers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-drinks">
+        <div class="menu-grid">
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=400&q=80" alt="Wine"/></div>
+            <div class="menu-info">
+              <div class="menu-top"><h3>Château Margaux 2018</h3><span class="price">₦185,000</span></div>
+              <p>Premier Grand Cru Classé, Bordeaux. Full-bodied, dark fruits, cedar & long finish.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1547595628-c61a29f496f0?w=400&q=80" alt="Cocktail"/></div>
+            <div class="menu-info">
+              <div class="menu-top"><h3>Velora Signature</h3><span class="price">₦18,500</span></div>
+              <p>Hennessy VSOP, hibiscus syrup, cardamom bitters, lemon, smoked rosemary mist.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&q=80" alt="Champagne"/></div>
+            <div class="menu-info">
+              <div class="menu-top"><h3>Dom Pérignon 2013</h3><span class="price">₦220,000</span></div>
+              <p>Vintage champagne, crisp brioche, white peach & mineral finish. Perfect celebration.</p>
+            </div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-img-wrap"><img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=400&q=80" alt="Mocktail"/></div>
+            <div class="menu-info">
+              <div class="menu-top"><h3>Lagos Sunrise</h3><span class="price">₦8,500</span></div>
+              <p>Passion fruit, tamarind, ginger beer, ugu leaf infusion & hibiscus rim. Non-alcoholic.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section class="section about-section" id="about">
+    <div class="about-layout">
+      <div class="about-visual">
+        <div class="about-img-main">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=700&q=80" alt="Chef" />
+        </div>
+        <div class="about-img-accent">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=400&q=80" alt="Dining" />
+        </div>
+        <div class="about-stat">
+          <span class="stat-num">6+</span>
+          <span class="stat-label">Years of Excellence</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <p class="section-eyebrow">Our Story</p>
+        <h2 class="section-title left">Crafted With<br><em>Passion & Purpose</em></h2>
+        <div class="title-ornament left"><span></span><span class="orn-diamond">◆</span><span></span></div>
+        <p class="about-body">Velora Bistro was born in 2019 from a simple belief: that Lagos deserves a dining experience as extraordinary as the city itself. Nestled in the heart of Victoria Island, we bridge the elegance of classical French technique with the bold, unapologetic spirit of West African cuisine.</p>
+        <p class="about-body">Every ingredient is sourced with intention. Every plate is composed with artistry. Every visit is designed to become a memory.</p>
+        <div class="chef-card">
+          <img src="https://images.unsplash.com/photo-1583394293214-bf87d1a05439?w=200&q=80" alt="Chef" class="chef-img" />
+          <div class="chef-info">
+            <p class="chef-name">Chef Adaeze Okonkwo</p>
+            <p class="chef-title">Executive Chef & Co-Founder</p>
+            <p class="chef-bio">Trained at Le Cordon Bleu Paris, with tenures at Noma and Alain Ducasse. Adaeze brings Michelin-level precision to Nigeria's finest table.</p>
+          </div>
+        </div>
+        <div class="about-pillars">
+          <div class="pillar"><span class="pillar-icon">◈</span><strong>Seasonal Menus</strong><p>Rotated quarterly with the finest produce.</p></div>
+          <div class="pillar"><span class="pillar-icon">◈</span><strong>Private Dining</strong><p>Bespoke events for up to 40 guests.</p></div>
+          <div class="pillar"><span class="pillar-icon">◈</span><strong>Wine Cellar</strong><p>1,200+ curated labels from 18 countries.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ GALLERY ═══ -->
+  <section class="section gallery-section" id="gallery">
+    <div class="section-header">
+      <p class="section-eyebrow">Visual Journey</p>
+      <h2 class="section-title">The Velora Experience</h2>
+      <div class="title-ornament"><span></span><span class="orn-diamond">◆</span><span></span></div>
+    </div>
+    <div class="gallery-grid">
+      <div class="g-item g-tall" data-index="1">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Dining" loading="lazy"/>
+        <div class="g-overlay"><span>The Ambience</span></div>
+      </div>
+      <div class="g-item" data-index="2">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Food" loading="lazy"/>
+        <div class="g-overlay"><span>Culinary Art</span></div>
+      </div>
+      <div class="g-item" data-index="3">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80" alt="Chef" loading="lazy"/>
+        <div class="g-overlay"><span>The Kitchen</span></div>
+      </div>
+      <div class="g-item g-wide" data-index="4">
+        <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?w=800&q=80" alt="Dessert" loading="lazy"/>
+        <div class="g-overlay"><span>Sweet Finales</span></div>
+      </div>
+      <div class="g-item" data-index="5">
+        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=600&q=80" alt="Wine" loading="lazy"/>
+        <div class="g-overlay"><span>Wine Cellar</span></div>
+      </div>
+      <div class="g-item" data-index="6">
+        <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=600&q=80" alt="Bar" loading="lazy"/>
+        <div class="g-overlay"><span>The Bar</span></div>
+      </div>
+      <div class="g-item g-tall" data-index="7">
+        <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=600&q=80" alt="Plating" loading="lazy"/>
+        <div class="g-overlay"><span>Precision Plating</span></div>
+      </div>
+      <div class="g-item" data-index="8">
+        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&q=80" alt="Steak" loading="lazy"/>
+        <div class="g-overlay"><span>Signature Dishes</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ RESERVATION ═══ -->
+  <section class="section reservation-section" id="reservation">
+    <div class="res-layout">
+      <div class="res-content">
+        <p class="section-eyebrow light">Reserve Your Evening</p>
+        <h2 class="section-title light">Book a<br><em>Table</em></h2>
+        <div class="title-ornament"><span></span><span class="orn-diamond">◆</span><span></span></div>
+        <p class="res-body">Whether it's an intimate dinner for two or a grand celebration, our team curates every detail to ensure your evening at Velora is nothing short of exceptional.</p>
+        <div class="res-hours">
+          <div class="rh-item"><strong>Mon – Thu</strong><span>6:00 PM – 11:00 PM</span></div>
+          <div class="rh-item"><strong>Fri – Sat</strong><span>5:00 PM – 12:00 AM</span></div>
+          <div class="rh-item"><strong>Sunday</strong><span>1:00 PM – 9:00 PM</span></div>
+        </div>
+      </div>
+      <div class="res-form-wrap">
+        <form class="res-form" id="resForm">
+          <h3>Reservation Details</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+234 800 000 0000" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Date</label>
+              <input type="date" required />
+            </div>
+            <div class="form-group">
+              <label>Time</label>
+              <select required>
+                <option value="">Select time</option>
+                <option>6:00 PM</option>
+                <option>6:30 PM</option>
+                <option>7:00 PM</option>
+                <option>7:30 PM</option>
+                <option>8:00 PM</option>
+                <option>8:30 PM</option>
+                <option>9:00 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Number of Guests</label>
+              <select required>
+                <option value="">Select guests</option>
+                <option>1 Guest</option>
+                <option>2 Guests</option>
+                <option>3 Guests</option>
+                <option>4 Guests</option>
+                <option>5–8 Guests</option>
+                <option>9+ Guests (Private)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Occasion</label>
+              <select>
+                <option value="">Select occasion</option>
+                <option>Birthday</option>
+                <option>Anniversary</option>
+                <option>Business Dinner</option>
+                <option>Date Night</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group full">
+            <label>Special Requests</label>
+            <textarea placeholder="Dietary requirements, allergies, special arrangements…" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-btn">Confirm Reservation</button>
+        </form>
+        <div class="form-success" id="formSuccess">
+          <span class="success-icon">✦</span>
+          <h3>Reservation Received</h3>
+          <p>Thank you. Our team will contact you within 2 hours to confirm your table. We look forward to welcoming you to Velora.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TESTIMONIALS ═══ -->
+  <section class="section testimonials-section">
+    <div class="section-header">
+      <p class="section-eyebrow">Guests' Words</p>
+      <h2 class="section-title">What They Say</h2>
+      <div class="title-ornament"><span></span><span class="orn-diamond">◆</span><span></span></div>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"Velora Bistro is in a league of its own. The Côte de Bœuf was the finest steak I've had in Lagos — perhaps anywhere. Chef Adaeze's mastery is unmistakable. We've already booked our anniversary dinner."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&q=80" alt="Guest" />
+          <div>
+            <strong>Emeka Nwachukwu</strong>
+            <span>Lagos Business Executive</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card featured">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"I've dined at restaurants across Paris, New York, and Tokyo. Velora holds its own with any of them. The truffle burrata and jasmine panna cotta alone are worth the trip. The service is impeccably warm yet professional."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1494790108755-2616b612b47c?w=80&q=80" alt="Guest" />
+          <div>
+            <strong>Amara Diallo</strong>
+            <span>Food Critic, Lagos Living</span>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-quote">"We hosted our corporate dinner here and the private dining room exceeded every expectation. Chef Adaeze's custom tasting menu had our international guests completely in awe. This is what Lagos dining should look like."</p>
+        <div class="testi-author">
+          <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&q=80" alt="Guest" />
+          <div>
+            <strong>Tunde Fashola-Adeyemi</strong>
+            <span>CEO, Apex Capital Group</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section class="section contact-section" id="contact">
+    <div class="section-header">
+      <p class="section-eyebrow">Find Us</p>
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="title-ornament"><span></span><span class="orn-diamond">◆</span><span></span></div>
+    </div>
+    <div class="contact-layout">
+      <div class="contact-info">
+        <div class="contact-item">
+          <span class="ci-icon">◈</span>
+          <div>
+            <strong>Address</strong>
+            <p>14 Adeola Odeku Street, Victoria Island<br>Lagos, Nigeria 101241</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="ci-icon">◈</span>
+          <div>
+            <strong>Phone</strong>
+            <p>+234 901 234 5678<br>+234 812 345 6789</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="ci-icon">◈</span>
+          <div>
+            <strong>Email</strong>
+            <p>reservations@velorabistro.ng<br>events@velorabistro.ng</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <span class="ci-icon">◈</span>
+          <div>
+            <strong>Dress Code</strong>
+            <p>Smart Casual to Formal.<br>We kindly request no sportswear.</p>
+          </div>
+        </div>
+      </div>
+      <div class="contact-map">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3964.7213899774527!2d3.4204!3d6.4281!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf53aec4dd92d%3A0x5f5aa37f7d95f1c7!2sVictoria%20Island%2C%20Lagos!5e0!3m2!1sen!2sng!4v1620000000000!5m2!1sen!2sng"
+          width="100%" height="100%" style="border:0;" allowfullscreen loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade" title="Velora Bistro Location">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="logo-script large">Velora</span>
+        <span class="logo-word">BISTRO</span>
+        <p>Premium continental & fusion dining<br>in the heart of Victoria Island, Lagos.</p>
+      </div>
+      <div class="footer-links">
+        <strong>Quick Links</strong>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reservation">Reservations</a></li>
+        </ul>
+      </div>
+      <div class="footer-hours">
+        <strong>Opening Hours</strong>
+        <ul>
+          <li><span>Mon – Thu</span><span>6:00 PM – 11:00 PM</span></li>
+          <li><span>Fri – Sat</span><span>5:00 PM – 12:00 AM</span></li>
+          <li><span>Sunday</span><span>1:00 PM – 9:00 PM</span></li>
+        </ul>
+        <p class="kitchen-note">Kitchen closes 30 mins before closing.</p>
+      </div>
+      <div class="footer-social">
+        <strong>Follow Us</strong>
+        <div class="social-icons">
+          <a href="#" class="soc" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+          </a>
+          <a href="#" class="soc" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="soc" aria-label="Twitter/X">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" class="soc" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.79a8.18 8.18 0 0 0 4.78 1.52V6.85a4.85 4.85 0 0 1-1.01-.16z"/></svg>
+          </a>
+        </div>
+        <a href="#reservation" class="btn-primary mt">Reserve Tonight</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Velora Bistro. All rights reserved.</p>
+      <p>Designed with excellence · Lagos, Nigeria</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
